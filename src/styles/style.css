@@ -74,6 +74,14 @@ a { color: inherit; }
 .nav a:hover { color: var(--fg); }
 .nav a:hover::after, .nav a[aria-current]::after { transform: scaleX(1); }
 .nav a[aria-current] { color: var(--fg); }
+.nav a.nav-discord { color: var(--lavender); }
+.nav a.nav-discord:hover { color: var(--fg); }
+.header-discord { display: none; align-items: center; justify-content: center; width: 44px; height: 44px; margin-right: -10px; color: var(--lavender); transition: color .2s; }
+.header-discord:hover { color: var(--fg); }
+.header-discord .icon { width: 22px; height: 22px; }
+
+/* Brand icons (inline SVG, follow the text colour) */
+.icon { display: block; flex: none; width: 18px; height: 18px; fill: currentColor; }
 
 /* Buttons */
 .btn {
@@ -191,6 +199,28 @@ main p code { font: 400 .88em var(--mono); color: var(--lavender); }
 .final h2 em { color: var(--lavender); }
 .final p { position: relative; max-width: 46ch; margin: 0 auto 36px; color: var(--muted); }
 .final .ctas { position: relative; justify-content: center; }
+.final p a, .community-follow a { color: var(--lavender); text-decoration-color: rgba(183, 108, 255, .5); text-underline-offset: 4px; }
+.final p a:hover, .community-follow a:hover { color: var(--fg); text-decoration-color: var(--neon); }
+.final .final-note { margin: 32px auto 0; font-size: 15px; }
+
+/* Community: two paths, Try it and Contribute */
+.community h2 { max-width: 18ch; margin: 0 0 18px; font: 300 clamp(38px, 4.6vw, 60px)/1.05 var(--serif); text-wrap: balance; }
+.community h2 em { color: var(--lavender); }
+.community-lede { max-width: 46ch; margin: 0; color: var(--muted); }
+.paths { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 56px; }
+.path {
+  display: flex; flex-direction: column; align-items: flex-start; min-width: 0;
+  padding: clamp(28px, 4vw, 44px); border: 1px solid var(--line); border-radius: 14px; background: var(--surface);
+  transition: border-color .25s var(--ease), box-shadow .25s var(--ease), opacity .7s var(--ease), transform .7s var(--ease);
+}
+.path:hover { border-color: rgba(183, 108, 255, .45); box-shadow: 0 0 40px -14px rgba(183, 108, 255, .35); }
+.path .path-label { margin: 0; font: italic 300 20px var(--serif); letter-spacing: .08em; color: var(--lavender); }
+.path h3 { margin: 6px 0 12px; font: 300 clamp(28px, 3vw, 36px)/1.1 var(--serif); }
+.path p { max-width: 40ch; margin: 0 0 30px; color: var(--muted); }
+.path .ctas { margin-top: auto; }
+.community-follow { margin: 40px 0 0; color: var(--muted); }
+.community-follow a { display: inline-flex; align-items: center; gap: 8px; }
+.community-follow .icon { width: 16px; height: 16px; }
 
 .site-footer { padding-block: 36px calc(36px + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
 .footer-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
@@ -198,6 +228,9 @@ main p code { font: 400 .88em var(--mono); color: var(--lavender); }
 .footer-brand img { display: block; width: auto; height: 20px; }
 .site-footer a { text-decoration-color: var(--line); text-underline-offset: 4px; }
 .footer-nav { display: flex; gap: 24px; }
+.footer-social { display: flex; gap: 4px; margin: -10px; }
+.footer-social a { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; transition: color .2s; }
+.footer-social .icon { width: 18px; height: 18px; }
 .site-footer a:hover { color: var(--fg); text-decoration-color: var(--neon); }
 
 /* Scroll reveal: only what starts below the fold is hidden, so the first frame is complete */
@@ -211,6 +244,8 @@ main p code { font: 400 .88em var(--mono); color: var(--lavender); }
 
 @media (max-width: 860px) {
   .nav { display: none; }
+  .header-discord { display: inline-flex; }
+  .paths { grid-template-columns: 1fr; }
   .chapter, .stack { grid-template-columns: 1fr; }
   .chapter.flip .text { order: 0; }
   .grid { grid-template-columns: 1fr 1fr; }

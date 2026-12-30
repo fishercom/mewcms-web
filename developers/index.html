@@ -116,7 +116,7 @@
       <div class="wrap stack">
         <div class="stack-text">
           <h2 class="rv">Run it on your machine.</h2>
-          <p class="rv" style="--i:1">You need PHP 8.3 or newer, Composer, and Node.js 20 or newer. SQLite is enough to start. The seeder creates the languages, a default site, the profiles and an administrator, and the default theme can load a starting home page, menus and a contact form.</p>
+          <p class="rv" style="--i:1">You need PHP 8.3 or newer, Composer, and Node.js 20 or newer. SQLite is enough to start. Set the administrator’s email and password in <code>.env</code> first: the seeder needs them. It creates the languages, a default site, the roles and that administrator, and the default theme can load a starting home page, menus and a contact form.</p>
           <a class="btn rv" style="--i:2" href="%VITE_GITHUB_URL%#-quick-start--installation" target="_blank" rel="noopener">Full install guide</a>
         </div>
         <div class="code-pair rv" style="--i:1">
@@ -128,6 +128,7 @@ npm install
 
 <span class="c"># Configure, create the database and seed it</span>
 cp .env.example .env
+<span class="c"># Set MEWCMS_ADMIN_EMAIL and MEWCMS_ADMIN_PASSWORD in .env</span>
 php artisan key:generate
 touch database/database.sqlite
 php artisan migrate --seed
@@ -144,7 +145,7 @@ composer dev</pre>
       <div class="wrap stack">
         <div class="stack-text">
           <h2 class="rv">A theme is a folder.</h2>
-          <p class="rv" style="--i:1">Each site picks a theme in the admin. A theme holds its stylesheet, assets, fixed texts per language, optional starting content and the pages it wants to change. Any page it leaves out comes from the default theme, so a theme with no pages at all simply restyles the default ones.</p>
+          <p class="rv" style="--i:1">Each site picks a theme in the admin. A theme holds its stylesheet, assets, fixed texts per language, optional starting content and the pages it wants to change. Any page it leaves out comes from the default theme. The page templates editors can pick are the theme’s own.</p>
           <p class="rv" style="--i:2">Themes can live in their own repositories: link the folder into <code>resources/themes</code> before you build, and the CMS repository stays clean.</p>
           <a class="btn rv" style="--i:3" href="%VITE_GITHUB_URL%/blob/main/resources/themes/README.md" target="_blank" rel="noopener">Read the theme guide</a>
         </div>

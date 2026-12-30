@@ -93,7 +93,7 @@
           <h2 class="rv" style="--i:1">Many sites, one install.</h2>
           <div class="rule rv" style="--i:2"></div>
           <p class="rv" style="--i:3">Each site is matched by its domain and keeps its own pages, posts, menus, forms, sliders, redirects and layout settings. Slugs only have to be unique inside their site, so two brands can both have an “About” page.</p>
-          <p class="rv" style="--i:4">Media, tags, post types and languages are shared, so a team works from one library. A switcher in the admin header picks the site you are working on, and every list follows it.</p>
+          <p class="rv" style="--i:4">Media, tags, post types and languages are shared, so a team works from one library. A whole site can also leave as a single .zip and be imported into another install. A switcher in the admin header picks the site you are working on, and every list follows it.</p>
           <ul>
             <li class="rv" style="--i:5">One build and one admin for every domain</li>
             <li class="rv" style="--i:6">A theme, colours, font, title and favicon per site</li>
@@ -113,7 +113,7 @@
           <h2 class="rv" style="--i:1">Pages built from blocks, drawn by the theme.</h2>
           <div class="rule rv" style="--i:2"></div>
           <p class="rv" style="--i:3">Editors compose pages from ready-made blocks: hero, rich text, columns, gallery, slider, stats, quote, video, form, call to action and more. The editor previews every block with the site’s own stylesheets.</p>
-          <p class="rv" style="--i:4">A theme carries a site’s whole design and can add blocks of its own. It only needs the pages it changes; everything else falls back to the default theme.</p>
+          <p class="rv" style="--i:4">A theme carries a site’s whole design and can add blocks of its own. It only needs the pages it changes; any page it does not have comes from the default theme.</p>
           <ul>
             <li class="rv" style="--i:5">Save any arrangement as a reusable, synced block</li>
             <li class="rv" style="--i:6">Templates can limit which blocks a page may use</li>
@@ -132,7 +132,7 @@
           <span class="num rv">AI assistant</span>
           <h2 class="rv" style="--i:1">An AI writing assistant inside the editor.</h2>
           <div class="rule rv" style="--i:2"></div>
-          <p class="rv" style="--i:3">Give it a short brief and it outlines the page, drafts it in the blocks the theme allows, or rewrites a paragraph you have already written. Nothing is published until you say so.</p>
+          <p class="rv" style="--i:3">Give it a short brief and it outlines the page, drafts it with the theme’s blocks and your own reusable ones, or rewrites a paragraph you have already written. Nothing is published until you say so.</p>
           <p class="rv" style="--i:4">It also suggests the title, description and keywords for search engines, and gives a first translation when a page moves to another language.</p>
           <ul>
             <li class="rv" style="--i:5">Works with Claude or any OpenAI-compatible provider</li>
@@ -192,12 +192,13 @@
           <span class="num rv">Security, speed and SEO</span>
           <h2 class="rv" style="--i:1">Secure, fast and easy to find.</h2>
           <div class="rule rv" style="--i:2"></div>
-          <p class="rv" style="--i:3">Permissions are set per role and per module, page HTML is sanitized on save, public forms are rate limited, and every change and login lands in the activity log.</p>
+          <p class="rv" style="--i:3">Permissions are set per role, module and site. Accounts can use two-step verification, and a role can require it. Page HTML is sanitized on save, public forms are rate limited, and every change and login lands in the activity log.</p>
           <p class="rv" style="--i:4">Public pages are cached and refresh when you publish. Each site gets its own XML sitemap, <code>robots.txt</code>, Open Graph tags and redirects, and every page has an SEO review before it goes out.</p>
           <ul>
-            <li class="rv" style="--i:5">Roles with view and manage rights per module</li>
-            <li class="rv" style="--i:6">Sitemaps, redirects and an SEO checklist per page</li>
-            <li class="rv" style="--i:7">Cached public pages that refresh on publish</li>
+            <li class="rv" style="--i:5">Two-step verification, open sessions and recent sign-ins</li>
+            <li class="rv" style="--i:6">Roles with view and manage rights per module</li>
+            <li class="rv" style="--i:7">Sitemaps, redirects and an SEO checklist per page</li>
+            <li class="rv" style="--i:8">Cached public pages that refresh on publish</li>
           </ul>
         </div>
         <figure class="shot rv">
@@ -210,10 +211,10 @@
       <div class="wrap">
         <h2 class="rv">Content tools, all included.</h2>
         <div class="grid">
-          <div class="rv" style="--i:0"><h3>Custom fields</h3><p>Add text, image, repeater, price and other fields to any template, with no migrations.</p></div>
+          <div class="rv" style="--i:0"><h3>Custom fields</h3><p>Add text, image, repeater, price and other fields to any template or post type, with no migrations.</p></div>
           <div class="rv" style="--i:1"><h3>Post types</h3><p>Blog posts, products, projects or anything else, each with its own fields.</p></div>
-          <div class="rv" style="--i:2"><h3>Taxonomies</h3><p>Nested categories and tags with clean archive URLs.</p></div>
-          <div class="rv" style="--i:3"><h3>Forms</h3><p>Contact forms with validation, email notices and the submissions in the admin.</p></div>
+          <div class="rv" style="--i:2"><h3>Tags</h3><p>One flat set of tags for pages and posts, each with its own clean URL.</p></div>
+          <div class="rv" style="--i:3"><h3>Forms</h3><p>Contact forms with validation, email notices to the right person for each option, and the submissions in the admin.</p></div>
           <div class="rv" style="--i:4"><h3>Sliders</h3><p>Slides with images, video and buttons, also used as cards inside blocks.</p></div>
           <div class="rv" style="--i:5"><h3>Media</h3><p>Folders, drag-and-drop uploads and quick insert into the editor.</p></div>
           <div class="rv" style="--i:6"><h3>Menus</h3><p>Drag to reorder and nest items, one menu per language.</p></div>
